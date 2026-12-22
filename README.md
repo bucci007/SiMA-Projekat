@@ -69,9 +69,9 @@ Poslovni objekat obuhvata:
 - [x] Fizičko povezivanje uređaja
 - [x] Horizontalne mrežne trase
 - [x] Specifikacija mrežne opreme
-- [ ] IP adresiranje
-- [ ] VLAN segmentacija
-- [ ] Inter-VLAN rutiranje
+- [x] IP adresiranje
+- [x] VLAN segmentacija
+- [x] Inter-VLAN rutiranje
 - [ ] Konfiguracija servera
 - [ ] Internet i rezervna veza
 - [ ] Firewall i VPN
